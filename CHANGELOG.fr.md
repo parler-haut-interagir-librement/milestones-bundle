@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=cad8af26b6169aa87fcbcc38fd949494870fca7e873400564a37f9cf2f50dea1 -->
+<!-- phil-dev source-sha256=d857b772b5025be87c6c23b85317e23f4b418402f948df1967726cab0a8ddd7e -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/milestones-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-22
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.1.0-alpha - 2026-12-08
 
